@@ -18,15 +18,15 @@ body_class: page-privacy
   <h2>How TrueMath Processes Your Data</h2>
   <p>Before describing the categories of personal information we collect, it helps to understand how TrueMath actually processes data, because the architecture matters for privacy.</p>
 
-  <p>The Services consist of two layers. The first is a deterministic mathematical computation engine that runs on TrueMath's infrastructure inside Amazon Web Services. The second is a natural language interpretation layer powered by Anthropic's Claude, accessed through Anthropic's API. When you submit a request, the interpretation layer converts your natural language into a structured calculation request, and the computation engine executes the calculation.</p>
+  <p>The Services consist of two layers. The first is a deterministic mathematical computation engine that runs on TrueMath's infrastructure inside Amazon Web Services. The second is a natural language interpretation layer powered by Anthropic's Claude, accessed through Anthropic's API. When you submit a request in natural language, the interpretation layer converts it into a structured calculation request, and the computation engine executes the calculation.</p>
 
   <p>This split is important because:</p>
   <ul>
-    <li>When your request is read as natural language, it is sent to Anthropic's Claude through Anthropic's API, together with the title, description, and variables of the domain you asked</li>
+    <li>When your request is read as natural language, it is sent to Anthropic's Claude through Anthropic's API, together with the title, description, and variables of the domain the request is for</li>
     <li>Anthropic processes this data as our service provider, and under Anthropic's commercial terms it does not use this data to train its models</li>
     <li>TrueMath does not train any large language model on your inputs, your outputs, or any content you submit to the Services</li>
     <li>The deterministic computation engine processes your inputs entirely within TrueMath's AWS environment</li>
-    <li>If you connect your own AI application, such as Claude or ChatGPT, to the Services, that application interprets your request instead, and the Services send it the results. Its provider handles that data under its own privacy policy</li>
+    <li>If you connect your own AI application, such as Claude or ChatGPT, and it sends the Services a structured request, that application has interpreted your request instead, and the Services send it the results. A request it sends in natural language is interpreted as described above. Its provider handles that data under its own privacy policy</li>
   </ul>
 
   <p>Anthropic's commercial terms are published at <a href="https://www.anthropic.com/legal/commercial-terms" target="_blank" rel="noopener">anthropic.com/legal/commercial-terms</a>.</p>
@@ -36,7 +36,7 @@ body_class: page-privacy
   <h3>Information You Provide to Us</h3>
   <ul>
     <li><strong>Account Information.</strong> When you create an account, we collect your name, email address, login credentials, and, for paid plans, billing and payment information processed by our payment provider.</li>
-    <li><strong>Content You Submit.</strong> The inputs, prompts, file uploads, methodology descriptions, and other materials you provide when using the Services, along with the calculation outputs and lineage records returned to you. The Terms of Use describe how this Content is owned, used, and protected.</li>
+    <li><strong>Content You Submit.</strong> The inputs, prompts, methodology descriptions, and other materials you provide when using the Services, along with the calculation outputs and lineage records returned to you. The Terms of Use describe how this Content is owned, used, and protected.</li>
     <li><strong>Communications.</strong> Information you provide when you contact us for support, sales inquiries, or other purposes, including the contents of your messages.</li>
     <li><strong>Survey and Event Information.</strong> Information you provide when you participate in surveys, events, beta programs, or similar interactions.</li>
     <li><strong>Identity Verification.</strong> If we need to verify your identity, the information you provide for that purpose.</li>
@@ -61,14 +61,14 @@ body_class: page-privacy
     <li><strong>Video.</strong> Some pages on the marketing site play videos served by Cloudflare Stream. Cloudflare receives your IP address as part of normal video delivery.</li>
   </ul>
 
-  <p><strong>Application (app.truemath.ai).</strong> Once you are signed in, the application uses cookies and similar technologies only for local browser preferences and authenticated session state (for example, keeping you signed in and remembering UI preferences across visits). The application's pages for visitors who are not signed in, such as the sign-in, signup, password reset, and contact pages, also use the technologies below. The application does not set advertising cookies, and we do not engage in cross-context behavioral advertising.</p>
+  <p><strong>Application (app.truemath.ai).</strong> The sign-in, signup, password reset, and contact pages use the technologies below, whether or not you are signed in. Elsewhere, the application uses cookies and similar technologies only for local browser preferences and authenticated session state (for example, keeping you signed in and remembering UI preferences across visits). The application does not set advertising cookies, and we do not engage in cross-context behavioral advertising.</p>
   <ul>
     <li><strong>Google Analytics 4.</strong> These pages use Google Analytics 4 in the same way as the marketing site, including the cookies described above.</li>
     <li><strong>Google reCAPTCHA.</strong> The sign-in, signup, and contact forms use Google reCAPTCHA to protect them from automated abuse. reCAPTCHA collects hardware and software information, such as device and application data, and sends it to Google. Your use of reCAPTCHA is subject to Google's <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a> and <a href="https://policies.google.com/terms" target="_blank" rel="noopener">Terms of Service</a>.</li>
   </ul>
 
   <h3>Information from Third Parties</h3>
-  <p>We may receive information about you from third parties when you sign in through a third-party identity provider, when you interact with TrueMath on a social platform, or when third parties (such as our service providers) provide us with information needed to deliver the Services.</p>
+  <p>We may receive information about you from third parties when you interact with TrueMath on a social platform, or when third parties (such as our service providers) provide us with information needed to deliver the Services.</p>
 
   <h2>How We Use Personal Information</h2>
   <p>We use personal information to:</p>
@@ -99,10 +99,10 @@ body_class: page-privacy
   <h2>How We Share Personal Information</h2>
   <p>We share personal information in the following circumstances:</p>
   <ul>
-    <li><strong>Service Providers.</strong> With third-party providers who help us operate the Services, including cloud infrastructure (Amazon Web Services), the natural language interpretation layer (Anthropic), email delivery (Postmark), error reporting (Sentry), website analytics and form protection (Google), payment processing, and customer support. These providers are bound by contract to use personal information only for the purposes we direct.</li>
-    <li><strong>Other Members of Your Account.</strong> If you use the Services through a team or organization account, other members of that account can see information about you and your use of the Services, as their roles allow. For example, the account's owners and developers can see the notebooks other members create, and its owners and administrators manage who belongs to the account. An API key issued to the account can read all of the account's Content.</li>
+    <li><strong>Service Providers.</strong> With third-party providers who help us operate the Services, including cloud infrastructure (Amazon Web Services), the natural language interpretation layer (Anthropic), email delivery (Postmark), error reporting (Sentry), and, for paid plans, payment processing. These providers are bound by contract to use personal information only for the purposes we direct. Google also receives information through Google Analytics and reCAPTCHA, as described under Cookies and Similar Technologies, and handles the reCAPTCHA data under its own Privacy Policy.</li>
+    <li><strong>Other Members of Your Account.</strong> If you use the Services through a team or organization account, other members of that account can see information about you and your use of the Services, as their roles allow. For example, the account's owners and developers can see the notebooks other members create, and its owners and administrators manage who belongs to the account. An API key that acts as the account, rather than as one member, can read all of the account's Content.</li>
     <li><strong>Sharing You Initiate.</strong> When you share calculation records, lineage, or other Content with third parties through features the Services provide, the recipient will see what you have shared. You control what is shared and with whom.</li>
-    <li><strong>Applications You Connect.</strong> When you connect an AI application or other software to the Services, such as through our MCP server, an API key, or the command-line client, the Services send it the information it requests, within the access you granted. Its provider handles that information under its own privacy policy. You can disconnect an application, or revoke an API key, at any time in Settings in the TrueMath application.</li>
+    <li><strong>Applications You Connect.</strong> When you connect an AI application or other software to the Services, such as through our MCP server, an API key, or the command-line client, the Services send it the information it requests, within the access you granted. Its provider handles that information under its own privacy policy. You can disconnect an application, or revoke an API key you created, at any time in Settings in the TrueMath application.</li>
     <li><strong>Legal Requests.</strong> Where required by law, regulation, legal process, or governmental request, or where we believe in good faith that disclosure is necessary to protect our rights, our users, or the public.</li>
     <li><strong>Corporate Transactions.</strong> In connection with a merger, acquisition, financing, reorganization, sale of assets, bankruptcy, or similar transaction, in which case personal information may be transferred to the successor entity. We will notify you of any such transfer and any choices you may have.</li>
     <li><strong>Affiliates.</strong> With our corporate affiliates, who will process the information in a manner consistent with this Policy.</li>
