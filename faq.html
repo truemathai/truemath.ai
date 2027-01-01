@@ -223,7 +223,7 @@ body_class: page-faq
             <span class="faq-toggle"><svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M5 1v8M1 5h8" stroke-width="1.5" stroke-linecap="round"/></svg></span>
           </summary>
           <div class="faq-answer">
-            <p>Inside AWS. The TrueMath application, the calculation engine, and the LLM interface all run within AWS's secure environment. Data is encrypted in transit and at rest.</p>
+            <p>Inside AWS. The TrueMath application and the calculation engine run within AWS's secure environment, and requests read as natural language are sent to Anthropic's API, as described below. Data is encrypted in transit and at rest.</p>
           </div>
         </details>
 
@@ -233,8 +233,8 @@ body_class: page-faq
             <span class="faq-toggle"><svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M5 1v8M1 5h8" stroke-width="1.5" stroke-linecap="round"/></svg></span>
           </summary>
           <div class="faq-answer">
-            <p>TrueMath uses Anthropic's Claude, accessed through Amazon Bedrock. The LLM interprets what you're asking and which calculation to run; it does not perform the math itself. The math runs on TrueMath's deterministic calculation engine.</p>
-            <p>We chose Bedrock specifically because of how it handles data, which is the next question.</p>
+            <p>TrueMath uses Anthropic's Claude, accessed through Anthropic's API. The LLM interprets what you're asking and which calculation to run; it does not perform the math itself. The math runs on TrueMath's deterministic calculation engine.</p>
+            <p>Only requests TrueMath reads as natural language go to Claude. A request sent in structured form or as JSON is read without it.</p>
           </div>
         </details>
 
@@ -244,15 +244,8 @@ body_class: page-faq
             <span class="faq-toggle"><svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M5 1v8M1 5h8" stroke-width="1.5" stroke-linecap="round"/></svg></span>
           </summary>
           <div class="faq-answer">
-            <p>The LLM call goes through Amazon Bedrock, which is AWS's managed service for invoking foundation models. AWS's published Bedrock terms commit to the following:</p>
-            <ul>
-              <li>Customer prompts and completions are not used to train the underlying foundation models</li>
-              <li>Model providers, including Anthropic, do not have access to your prompts or completions</li>
-              <li>Data stays inside AWS infrastructure during the call and is not exposed to the public internet</li>
-              <li>Inputs and outputs are encrypted in transit and at rest</li>
-            </ul>
-            <p>TrueMath operates within these terms. Your calculation inputs, the prompts derived from them, and the LLM's responses stay inside the AWS environment for the duration of the request.</p>
-            <p>For the most current details, AWS publishes the Bedrock data privacy commitments at <a href="https://aws.amazon.com/bedrock/security-compliance/" target="_blank" rel="noopener">aws.amazon.com/bedrock/security-compliance</a>.</p>
+            <p>TrueMath sends your request to Anthropic's API, together with the title, description, and variables of the domain the request is for, over an encrypted connection. Anthropic processes this data as TrueMath's service provider, and under Anthropic's commercial terms it does not use this data to train its models.</p>
+            <p>The calculation itself runs on TrueMath's engine inside AWS. Anthropic publishes its commercial terms at <a href="https://www.anthropic.com/legal/commercial-terms" target="_blank" rel="noopener">anthropic.com/legal/commercial-terms</a>.</p>
           </div>
         </details>
 
@@ -262,7 +255,7 @@ body_class: page-faq
             <span class="faq-toggle"><svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M5 1v8M1 5h8" stroke-width="1.5" stroke-linecap="round"/></svg></span>
           </summary>
           <div class="faq-answer">
-            <p>No. TrueMath does not train models on your calculation inputs or outputs, and the underlying foundation models accessed through Bedrock are not trained on your prompts either.</p>
+            <p>No. TrueMath does not train models on your calculation inputs or outputs, and under Anthropic's commercial terms, Anthropic does not train its models on the requests TrueMath sends it either.</p>
           </div>
         </details>
 

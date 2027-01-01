@@ -1,17 +1,17 @@
 ---
 layout: default
-title: "Terms of Service — TrueMath"
-description: "The terms that govern access to and use of TrueMath's application, APIs, SDKs, and related services."
+title: "Terms of Use — TrueMath"
+description: "The terms that govern access to and use of TrueMath's application, APIs, MCP server, command-line client, and related services."
 body_class: page-terms
 ---
 
 <div class="page-wrap">
 
   <span class="doc-label">Legal</span>
-  <h1 class="doc-title">Terms of Service</h1>
-  <p class="doc-effective">Effective Date: May 13, 2026</p>
+  <h1 class="doc-title">Terms of Use</h1>
+  <p class="doc-effective">Effective Date: December 31, 2026</p>
 
-  <p class="doc-intro">These Terms of Service ("Terms") govern your access to and use of TrueMath's offerings, which include our online application, APIs, software development kits, and related services for individuals, teams, and enterprises, along with associated software applications and websites (collectively, the "Services"). By using the Services, you agree to these Terms, which form a contract between you and TrueMath, Inc., a Delaware corporation ("TrueMath," "we," "us," or "our").</p>
+  <p class="doc-intro">These Terms of Use ("Terms") govern your access to and use of TrueMath's offerings, which include our online application, APIs, MCP server, command-line client, Claude Code plugin, and related services for individuals, teams, and enterprises, along with associated software applications and websites (collectively, the "Services"). By using the Services, you agree to these Terms, which form a contract between you and TrueMath, Inc., a Delaware corporation ("TrueMath," "we," "us," or "our").</p>
 
   <p>If a separately signed agreement exists between you (or the organization on whose behalf you are using the Services) and TrueMath, that agreement controls to the extent it conflicts with these Terms.</p>
 
@@ -20,7 +20,7 @@ body_class: page-terms
   <p>Please also review our <a href="/privacy.html">Privacy Policy</a>, which describes how we handle personal information.</p>
 
   <h2>About Us</h2>
-  <p>TrueMath provides a deterministic mathematical computation platform with an AI-assisted natural language interface. The platform interprets a user's request using a large language model and executes the underlying calculation on TrueMath's deterministic computation engine, returning a result with full calculation lineage. The mathematical computation itself is performed by the deterministic engine, not by a language model. For more information, please visit <a href="https://truemath.ai">truemath.ai</a>.</p>
+  <p>TrueMath provides a deterministic mathematical computation platform with an AI-assisted natural language interface. The platform accepts a request in structured form, or in natural language that a large language model converts into structured form, and executes the underlying calculation on TrueMath's deterministic computation engine, returning a result with full calculation lineage. The mathematical computation itself is performed by the deterministic engine, not by a language model. For more information, please visit <a href="https://truemath.ai">truemath.ai</a>.</p>
 
   <h2>Registration and Access</h2>
 
@@ -28,7 +28,7 @@ body_class: page-terms
   <p>You must be at least 18 years old, or the age of majority in your jurisdiction, to use the Services. The Services are designed for professional and business use and are not intended for minors.</p>
 
   <h3>Account Creation</h3>
-  <p>To use the Services you must register and provide accurate, complete, and current information. You are responsible for keeping your account credentials secure and for all activities conducted under your account. If you create an account or use the Services on behalf of an organization, you represent that you have the legal authority to bind that organization to these Terms, and references to "you" include that organization.</p>
+  <p>To use the Services you must register and provide accurate, complete, and current information. You are responsible for keeping your account credentials and API keys secure, for the access you grant to applications you connect to the Services, and for all activities conducted under your account, including activities through those keys and applications. If you create an account or use the Services on behalf of an organization, you represent that you have the legal authority to bind that organization to these Terms, and references to "you" include that organization.</p>
 
   <h3>Team and Organization Accounts</h3>
   <p>Account administrators may invite others to access the Services under the same account. The administrator is responsible for the conduct of users under their account, for managing access permissions, and for ensuring that users comply with these Terms.</p>
@@ -44,7 +44,7 @@ body_class: page-terms
     <li>Infringing, misappropriating, or violating the intellectual property or other rights of any party</li>
     <li>Modifying, copying, leasing, selling, or distributing any part of the Services except as expressly permitted</li>
     <li>Attempting to reverse-engineer, decompile, or otherwise discover the source code, models, algorithms, or systems underlying the Services, except where such restriction is prohibited by applicable law</li>
-    <li>Automatically extracting data or output from the Services without our express written permission</li>
+    <li>Automatically extracting data or output from the Services without our express written permission, other than through the APIs, MCP server, command-line client, or other interfaces we provide for that purpose</li>
     <li>Misrepresenting Outputs as human-generated when they are not, or misrepresenting the source of any computation as your own work where it is the work of the Services</li>
     <li>Disrupting, interfering with, or circumventing any restrictions, protections, or safety measures built into the Services</li>
     <li>Using the Services or any Output to develop or train any product or service competitive with TrueMath</li>
@@ -52,10 +52,13 @@ body_class: page-terms
   </ul>
 
   <h3>Software</h3>
-  <p>The Services may include downloadable software, including mobile applications and SDKs, which may update automatically. Some of this software may include open-source components governed by separate license terms made available with the software.</p>
+  <p>The Services may include downloadable software, including the TrueMath command-line client and the TrueMath plugin for Claude Code. The plugin may update automatically. Each is licensed to you under the license that comes with it, in addition to these Terms. If that license conflicts with these Terms, the license controls for that software. Some of this software may include open-source components governed by separate license terms made available with the software.</p>
 
   <h3>Third-Party Services</h3>
-  <p>Some aspects of the Services may rely on or interoperate with third-party software, products, or services ("Third-Party Services"), including but not limited to cloud infrastructure providers and large language model providers. Third-Party Services are subject to their own terms, and we are not responsible for them. The Services use Amazon Web Services for hosting and Anthropic's Claude (accessed through Amazon Bedrock) for natural language interpretation, as further described in our <a href="/privacy.html">Privacy Policy</a>.</p>
+  <p>Some aspects of the Services may rely on or interoperate with third-party software, products, or services ("Third-Party Services"), including but not limited to cloud infrastructure providers and large language model providers. Third-Party Services are subject to their own terms, and we are not responsible for them. The Services use Amazon Web Services for hosting and Anthropic's Claude (accessed through Anthropic's API) for natural language interpretation, as further described in our <a href="/privacy.html">Privacy Policy</a>.</p>
+
+  <h3>Applications You Connect</h3>
+  <p>You may connect an AI application or other software of your choosing, such as Claude or ChatGPT, to the Services through our MCP server, command-line client, or APIs. When you do, the Services send that application the Content it requests, within the access you granted it. The application's provider handles that Content under your agreement with that provider, not under these Terms. If the application interprets your request before sending it to the Services, that interpretation is the application's, not TrueMath's, and you are responsible for checking it.</p>
 
   <h3>Feedback</h3>
   <p>If you provide feedback, suggestions, or ideas about the Services, you agree that we may use them without obligation or compensation to you.</p>
@@ -81,40 +84,40 @@ body_class: page-terms
   <p>We may access, use, retain, and process your Content to:</p>
   <ul>
     <li>Provide, maintain, and operate the Services</li>
-    <li>Improve, train, and develop our platform technology, including the Domain Builder Assistant and the Library, using aggregated and anonymized patterns derived from usage. We do not use the substance of your Input or your Custom Domains to train any large language model</li>
+    <li>Improve, train, and develop our platform technology, including the Library, using aggregated and anonymized patterns derived from usage. We do not use the substance of your Input or your Custom Domains to train any large language model</li>
     <li>Comply with legal obligations and respond to lawful requests</li>
     <li>Detect, prevent, and address fraud, abuse, security incidents, and violations of these Terms</li>
     <li>Provide support, debug issues, and improve the quality and reliability of the Services</li>
   </ul>
 
   <h3>What We Do Not Do</h3>
-  <p>We do not train any large language model on your Content. We do not provide your Content to language model providers for training purposes. We do not sell your Content. The foundation models accessed through Amazon Bedrock to provide the natural language interface are not trained on your prompts or completions, consistent with AWS's published Bedrock terms.</p>
+  <p>We do not train any large language model on your Content. We do not provide your Content to language model providers for training purposes. We do not sell your Content. Under Anthropic's commercial terms, Anthropic does not train its models on the requests we send it to provide the natural language interface or on the responses it returns.</p>
 
   <h3>Accuracy of the Services</h3>
   <p>The Services consist of two distinct layers, and accuracy expectations differ between them.</p>
   <p><strong>Deterministic computation.</strong> Given a calculation path and inputs, TrueMath's computation engine produces reproducible, deterministic results. The same calculation path applied to the same inputs will return the same result every time.</p>
-  <p><strong>Natural language interpretation.</strong> The interpretation layer that converts your natural-language request into a structured calculation request relies on artificial intelligence and may, on occasion, select an incorrect calculation path or misinterpret an input. The Services display the interpreted calculation path to you so that you can review and confirm it before relying on the result. You are responsible for verifying that the interpreted calculation path matches your intent before relying on Outputs for material decisions, particularly where regulatory, fiduciary, or contractual obligations apply.</p>
+  <p><strong>Natural language interpretation.</strong> The interpretation layer that converts your natural-language request into a structured calculation request relies on artificial intelligence and may, on occasion, select an incorrect calculation path or misinterpret an input. With each answer, the Services show you how your request was interpreted, so that you can check it before relying on the result. You are responsible for verifying that the interpreted calculation path matches your intent before relying on Outputs for material decisions, particularly where regulatory, fiduciary, or contractual obligations apply.</p>
   <p>You acknowledge that interpretive errors are a known characteristic of AI-assisted natural language interfaces. The Calculation Lineage is provided to support your review of every Output.</p>
 
-  <h2>Domain Builder Assistant</h2>
+  <h2>Custom Domains</h2>
 
-  <h3>What the Assistant Does</h3>
-  <p>The Domain Builder Assistant is a feature that allows you to build new calculation domains, or extend existing ones, by describing your methodology to the Services in natural language. The Assistant uses Anthropic's Claude (accessed through Amazon Bedrock) to interpret your description and produces a structured calculation domain ("Custom Domain") within the Services.</p>
+  <h3>Building Custom Domains</h3>
+  <p>The Services allow you to build new calculation domains, or extend existing ones, within your account ("Custom Domains"). You can build a Custom Domain yourself in the application, or have an AI application you connect to the Services build it for you through our MCP server, command-line client, or APIs, as described under Applications You Connect.</p>
 
   <h3>Ownership of Custom Domains</h3>
-  <p>You own the Custom Domains you create using the Assistant, including the methodology, calculation logic, and configurations specific to your domain. TrueMath retains all rights in the underlying platform technology, including the structure of activities, variables, and calculation graphs that enable Custom Domains to function within the Services.</p>
+  <p>You own the Custom Domains you create, including the methodology, calculation logic, and configurations specific to your domain. TrueMath retains all rights in the underlying platform technology, including the structure of activities, variables, and calculation graphs that enable Custom Domains to function within the Services.</p>
 
   <h3>Confidentiality of Custom Domains</h3>
-  <p>We will not publish, share, or otherwise make your Custom Domains available to other users or to the public without your express consent. Your Custom Domains remain accessible only to you and to users you have authorized within your account.</p>
+  <p>We will not publish, share, or otherwise make your Custom Domains available to other users or to the public without your express consent. Your Custom Domains remain accessible only to you, to users you have authorized within your account, and to TrueMath for the purposes described in Our Use of Content, which apply to your Custom Domains as they do to your Content. When a question to a Custom Domain is interpreted from natural language, the domain's title, description, and variables are sent with the question to the natural language interpretation layer described in our <a href="/privacy.html">Privacy Policy</a>.</p>
 
-  <h3>Operational Use of Assistant Conversations</h3>
-  <p>We log conversations with the Assistant for legitimate operational purposes, including debugging, abuse prevention, security, quality assurance, and improvement of the Assistant feature. We may use aggregated and anonymized patterns derived from Assistant conversations to improve the platform technology, the Library, and the Assistant itself. We do not use the substance of your Custom Domains, your methodology descriptions, or your Assistant conversations to train any large language model, and we do not share them with language model providers for training purposes.</p>
+  <h3>Operational Use of Domain Building</h3>
+  <p>We keep the drafts, published versions, and tests of your Custom Domains, along with logs of requests to the Services, for legitimate operational purposes, including debugging, abuse prevention, security, quality assurance, and improvement of the Services. We may use aggregated and anonymized patterns derived from how Custom Domains are built and used to improve the platform technology and the Library. We do not use the substance of your Custom Domains or your methodology descriptions to train any large language model, and we do not share them with language model providers for training purposes.</p>
 
   <h3>Future Sharing or Publication</h3>
   <p>If we develop features in the future that allow you to publish, share, or distribute your Custom Domains beyond your account (for example, contributing a Custom Domain back to the Library or publishing it for use by other customers), such features will be opt-in and subject to additional terms presented to you at the time. We will not publish or distribute your Custom Domains without your explicit, affirmative consent.</p>
 
   <h2>Intellectual Property Rights</h2>
-  <p>TrueMath and our affiliates own all right, title, and interest in the Services, including the computation engine, the Library of pre-built domains, the Calculation Lineage representation format, the Domain Builder Assistant, the user interface, all software, documentation, and all related intellectual property. Nothing in these Terms grants you any rights in the Services other than the limited rights expressly granted here.</p>
+  <p>TrueMath and our affiliates own all right, title, and interest in the Services, including the computation engine, the Library of pre-built domains, the Calculation Lineage representation format, the user interface, all software, documentation, and all related intellectual property. Nothing in these Terms grants you any rights in the Services other than the limited rights expressly granted here.</p>
 
   <h2>Paid Subscriptions</h2>
 
